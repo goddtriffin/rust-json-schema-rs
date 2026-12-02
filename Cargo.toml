@@ -1,0 +1,13 @@
+[package]
+name = "bowtie-rust-json-schema-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+json-schema-rs = { version = "0.1.0", features = ["arbitrary-precision"] }
+serde_json = { version = "1.0", features = ["arbitrary_precision"] }
+os_info = "3.15.0"
+rustc_version_runtime = "0.3.0"
+
+[build-dependencies]
+cargo-lock = "11.0"
